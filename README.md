@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/surafel-mengist-3a254b261">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="25"/>
   </a>
-  <a href="https://my-website-iota-olive-21.vercel.app/">
+  <a href="[https://my-website-iota-olive-21.vercel.app](https://surafel-dev-tau.vercel.app/)/">
     <img src="https://img.shields.io/badge/Portfolio-FF5733?style=for-the-badge&logo=google-chrome&logoColor=white" height="25"/>
   </a>
   <a href="https://github.com/abyssiniatech">
